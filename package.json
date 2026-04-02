@@ -1,0 +1,7 @@
+{
+  "name": "demo-repo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal storefront demo for a GitHub edit workflow.",
+  "type": "module"
+}
